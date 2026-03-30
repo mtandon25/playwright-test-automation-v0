@@ -1,0 +1,28 @@
+{
+  "default": {
+    "formatOptions": {
+      "snippetInterface": "async-await"
+    },
+    "paths": [
+      "tests/Features/**/**/*.feature",
+      "tests/Features/**/*.feature"
+    ],
+    "format": [
+      "progress-bar",
+      "usage:reports/usage.txt",
+      "html:reports/BigComm-Standard-QE2-report.html",
+      "json:reports/BigComm-Standard-QE2-report.json",
+      "rerun:reports/BigComm-Standard-QE2-failedSteps.txt"
+    ],
+    "publish": true,
+    "dryRun": false,
+    "parallel": 1,
+    "retry": 1,
+    "require": [
+      "cucumberParallel.config.js",
+      "tests/runner/hooks.js",
+      "tests/Steps_Def/*.js",
+      "tests/Steps_Def/**/**/*.js"
+    ]
+  }
+}

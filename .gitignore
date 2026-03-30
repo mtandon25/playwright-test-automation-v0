@@ -1,0 +1,13 @@
+.vscode
+.idea
+node_modules/
+playwright-report/
+reports/
+testData/chkoutdynamic.json
+.DS_Store
+.cucumber+/
+pageObjects/bigcommerce/.DS_Store
+testMethods/BigCommerce/.DS_Store
+tests/Features/NF_Standard_Features/.DS_Store
+tests/Features/NF_Standard_Features/BigCommerce_Standard_Features/.DS_Store
+tests/Steps_Def/standard_steps/.DS_Store

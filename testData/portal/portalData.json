@@ -1,0 +1,102 @@
+
+{
+    "nfToken": "NF_prod_6cb3281575fe4eeb7fbbc09864a85359",
+    "amount": "5000",
+    "shippingAmount": "6000",
+    "shippingMethod": "UPS Ground",
+    "gatewayName": "Authorize.net",
+    "gatewayStatus": "pass",
+    "cardAttempts": "12",
+    "customerIP": "1.178.47.255",
+    "referialCode": "840cc18f8",
+    "avsResultCode": "N",
+    "cvvResultCode": "1",
+    "cavvResultCode": "A",
+    "currencyCode": "USD",
+    "discountPrice": "5.00",
+    "discountPercentage": "5",
+    "customer": {
+      "id": "1000315",
+      "email": "abc@nofraud.com",
+      "joinedOn": "12/01/2018",
+      "lastSignIn": "12/25/2018",
+      "lastPurchaseDate": "12/25/2018",
+      "totalPreviousPurchases": 5,
+      "totalPurchaseValue": 4000,
+      "savedCcAddedOn": "12/25/2018"
+    },
+    "merchant": {
+      "name": "Nofraud",
+      "email": "s.singh@nofraud.com",
+      "website": "www.nofraud.com",
+      "productType": "Goods"
+    },
+    "order":{
+      "invoiceNumber": "1123581321",
+      "orderType": "one-time",
+      "referringSite": "Google",
+      "referringUrl": "https://www.google.com/search?q=test+company&oq=test+company&sourceid=chrome&ie=UTF-8",
+      "landingPage": "https://www.test-company.com",
+      "landingPageType" : "home"
+    },
+    "payment": {
+      "method": "Credit Card",
+      "creditCard": {
+      "expirationDate": "09/2042",
+      "cardCode": "777",
+      "cardType": "visa",
+      "cardNumber": "4111111111111115"
+      }
+    },
+    "travel": {
+      "travelDate": "12/31/2018",
+      "destination": "Denver, CO",
+      "pointOfOrigin": "Seattle, WA"
+    },
+    "billTo": {
+      "firstName": "QE Postman",
+      "lastName": "Testing",
+      "company": "Postman Test",
+      "address": "1234 Fake Street Eau",
+      "city": "Claire",
+      "state": "WI",
+      "zip": "1234567",
+      "country": "CA",
+      "phoneNumber": "5555555555"
+    },
+    "shipTo": {
+      "firstName": "TestQE1234",
+      "lastName": "Testing",
+      "company": "Postman Test",
+      "address": "1153 Ave A",
+      "city": "SOME3",
+      "state": "CO",
+      "zip": "123456",
+      "country": "US"
+    },
+    "lineItems": [
+      {
+        "sku": "12345",
+        "name": "Example Product 1",
+        "price": 37.36,
+        "quantity": 3,
+        "category": "Example Category 1",
+        "manufacturer": "Example Manufacturer 1",
+        "notes": "Example Notes 1"
+      },
+      {
+        "sku": "23456",
+        "name": "Example Product 2",
+        "price": 37.87,
+        "quantity": 1,
+        "category": "Example Category 2",
+        "manufacturer": "Example Manufacturer 2",
+        "notes": "Example Notes 2"
+      }
+    ],
+    "userFields": {
+      "field1": "value1",
+      "field2": "value2",
+      "paypal_custom": "{\n\\\"n\\n\\f\\f\\r\r"
+    }
+  }

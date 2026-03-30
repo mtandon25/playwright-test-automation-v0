@@ -1,0 +1,114 @@
+[
+    {
+        "field": "payment.creditCard.joined_type_and_last4", 
+        "transactionField": "Gateway.payment.creditCard.joined_type_and_last4",
+        "value": "visa1111",
+        "storeField": "cardNumber",
+        "storeValue": "4111111111111111"
+    },
+    {
+        "field": "Last Name",
+        "field_QE1": "billTo.lastName",
+        "transactionField": "Gateway.Last Name",
+        "value": "LName",
+        "storeField": "lastName",
+        "updateValue": "Last"
+    },
+    {
+        "field": "Email Address",
+        "field_QE1": "customer.email",
+        "transactionField": "Gateway.Email Address",
+        "value": "test@nofraud.com",
+        "storeField": "email",
+        "updateValue": "test+2@nofraud.com"
+    },
+    {
+        "field": "First Name",
+        "transactionField": "Gateway.First Name",
+        "value": "FName",
+        "storeField": "firstName",
+        "updateValue": "First"
+    },
+    {
+        "field": "billTo.addressNormalLong",
+        "transactionField": "Gateway.billTo.addressNormalLong",
+        "value": "addy1",
+        "storeField": "address"
+    },
+    {
+        "field": "Shipping Country",
+        "transactionField": "Gateway.Shipping Country",
+        "value": "US",
+        "storeField": "country"
+    },
+    {
+        "field": "Billing Country",
+        "transactionField": "Gateway.Billing Country",
+        "value": "US",
+        "storeField": "country"
+    },
+    {
+        "field": "State", 
+        "transactionField": "Gateway.State",
+        "value": "CA",
+        "storeField": "state"
+    },
+    {
+        "field": "Zip",
+        "transactionField": "Gateway.Zip",
+        "value": "90210",
+        "storeField": "zip"
+    },
+    {
+        "field": "payment.creditCard.expirationDate",
+        "transactionField": "Gateway.payment.creditCard.expirationDate",
+        "value": "12/2029",
+        "storeField": "expirationDate"
+    },
+    {
+        "field": "payment.creditCard.cardCode",
+        "transactionField": "Gateway.payment.creditCard.cardCode",
+        "value": "123",
+        "storeField": "cvv"
+    },
+    {
+        "field": "Billing company name", 
+        "transactionField": "Gateway.Billing company name",
+        "value": "NoFraud",
+        "storeField": "companyName"
+    },
+    {
+        "field": "Phone Number", 
+        "transactionField": "Gateway.Phone Number",
+        "value": "121255555555",
+        "storeField": "phoneNumber"
+    },
+    {
+        "field": "payment.creditCard.cardType", 
+        "transactionField": "Gateway.payment.creditCard.cardType",
+        "value": "visa",
+        "storeField": "cardType"
+    },
+    {
+        "field": "currency_code", 
+        "transactionField": "Gateway.currency_code",
+        "value": "USD",
+        "storeField": "currency"
+    },
+    {
+        "field": "currency_used",
+        "transactionField": "Exchange Rate.currency_code",
+        "value": "USD",
+        "storeField": "currency"
+    },
+    {
+        "field": "Ship To City",
+        "transactionField": "Gateway.Ship To City",
+        "storeField": "city",
+        "value": "Beverly Hills"
+    },
+    {
+        "storeField": "apt",
+        "value": "1"
+    }
+]
